@@ -616,9 +616,7 @@ Production environment variables are configured through the Render dashboard. Da
 
 **Interview Video Link:**
 
-Add your public Google Drive or YouTube (Unlisted) interview video link here before submission.
-
-The video should answer any two technical interview questions from the assignment.
+https://www.youtube.com/watch?v=g7fe8q4rY8A
 
 ## Author
 
